@@ -1,0 +1,32 @@
+body:
+- type: markdown
+  attributes:
+    value: '**This question is public.** Leave out private URLs, browsing history, cookies and backup files.'
+- type: dropdown
+  id: topic
+  attributes:
+    label: What are you trying to do?
+    options:
+    - Save a page
+    - Search saved text
+    - Organize tags
+    - Back up or restore
+    - Set up rytemarks
+    - Something else
+  validations:
+    required: true
+- type: input
+  id: setup
+  attributes:
+    label: Browser and setup
+    placeholder: Firefox on Linux, using the bookmarklet
+  validations:
+    required: true
+- type: textarea
+  id: question
+  attributes:
+    label: What did you save or search for?
+    placeholder: I saved a public article. Its title comes up in search, but a phrase from the first paragraph
+      does not.
+  validations:
+    required: true

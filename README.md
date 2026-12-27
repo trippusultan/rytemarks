@@ -80,6 +80,10 @@ Everything lives in **one file**, `marks.db`: bookmarks, tags, notes, saved page
 
 rytemarks is a **single-user app for your own computer**, not a service for the internet. It binds to `127.0.0.1`, rejects requests whose `Host` is not localhost (DNS-rebinding guard) and refuses cross-site `POST`s; `/save` needs the save-button key or a request from the app's own pages. There is **no login**, so never expose the port to a network. The server fetches the links you save, and the database is not encrypted. Details, and how to report a vulnerability, are in [SECURITY.md](SECURITY.md).
 
+## Questions about saving or finding a page?
+
+[Ask in Q&A](https://github.com/trippusultan/rytemarks/discussions/new?category=q-a). Tell us which browser you use and whether you saved the page with the bookmarklet or pasted its URL. If the address is private, use a public example instead.
+
 ## Development
 
 ```
